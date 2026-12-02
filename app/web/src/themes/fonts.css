@@ -1,41 +1,9 @@
-/* Fontes locais (OFL-1.1), empacotadas via @fontsource: funcionam offline no Windows. */
+/* Local OFL-1.1 fonts for the two active themes (Soft Light & Modern Dark). */
 @import "@fontsource/host-grotesk/latin-600.css";
 @import "@fontsource/host-grotesk/latin-700.css";
 @import "@fontsource/instrument-sans/latin-400.css";
 @import "@fontsource/instrument-sans/latin-600.css";
+@import "@fontsource/instrument-sans/latin-700.css";
 @import "@fontsource/geist-sans/latin-400.css";
 @import "@fontsource/geist-sans/latin-500.css";
 @import "@fontsource/geist-mono/latin-400.css";
-@import "@fontsource/eb-garamond/latin-400.css";
-@import "@fontsource/eb-garamond/latin-400-italic.css";
-@import "@fontsource/instrument-sans/latin-700.css";
-@import "@fontsource/ibm-plex-mono/latin-400.css";
-@import "@fontsource/ibm-plex-mono/latin-500.css";
-@import "@fontsource/source-serif-4/latin-400.css";
-@import "@fontsource/source-serif-4/latin-600.css";
-
-/* The selected scientific font is also embedded in the exported file. */
-@font-face {
-  font-family: "DejaVu Serif";
-  src: url("../services/export/fonts/DejaVuSerif.ttf") format("truetype");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "DejaVu Serif";
-  src: url("../services/export/fonts/DejaVuSerif-Bold.ttf") format("truetype");
-  font-weight: 600 700;
-  font-display: swap;
-}
-@font-face {
-  font-family: "DejaVu Sans Mono";
-  src: url("../services/export/fonts/DejaVuSansMono.ttf") format("truetype");
-  font-weight: 400;
-  font-display: swap;
-}
-@font-face {
-  font-family: "DejaVu Sans Mono";
-  src: url("../services/export/fonts/DejaVuSansMono-Bold.ttf") format("truetype");
-  font-weight: 600 700;
-  font-display: swap;
-}

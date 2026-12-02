@@ -1,10 +1,10 @@
 {
   "name": "@desvtag/web",
-  "version": "0.4.1",
+  "version": "0.5.0",
   "private": true,
   "license": "MIT",
   "type": "module",
-  "description": "Interface compartilhada do DesvTAG (navegador e Windows/Tauri)",
+  "description": "Interface simplificada do DesvTAG v0.5 (DOE, Superfície de Resposta e ANOVA + Tukey)",
   "engines": {
     "node": ">=26"
   },
@@ -23,18 +23,12 @@
     "tauri": "tauri"
   },
   "dependencies": {
-    "@fontsource/eb-garamond": "5.3.0",
     "@fontsource/geist-mono": "5.3.0",
     "@fontsource/geist-sans": "5.3.0",
     "@fontsource/host-grotesk": "5.3.0",
-    "@fontsource/ibm-plex-mono": "5.3.0",
     "@fontsource/instrument-sans": "5.3.0",
-    "@fontsource/source-serif-4": "5.3.1",
     "@tauri-apps/api": "2.12.4",
-    "docx": "9.15.1",
     "i18next": "26.6.0",
-    "linkedom": "0.18.15",
-    "pdfmake": "0.3.13",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "react-i18next": "17.1.10"

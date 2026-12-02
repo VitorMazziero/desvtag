@@ -3,6 +3,7 @@ import { createRoot } from "react-dom/client";
 import { I18nextProvider } from "react-i18next";
 import { App } from "./app/App";
 import "./app/app.css";
+import "./app/v05.css";
 import { createI18n } from "./i18n";
 import { createDefaultEngineClient } from "./services/engine";
 import { EngineProvider } from "./services/engine/EngineContext";
@@ -15,13 +16,9 @@ import "./themes/fonts.css";
 import "./themes/tokens.css";
 import "./themes/soft-light.css";
 import "./themes/modern-dark.css";
-import "./themes/professional.css";
-import "./themes/industrial.css";
-import "./themes/organic.css";
-import "./themes/clay.css";
 
 const initial = loadPreferences();
-applyPreferences(initial); // antes da primeira pintura: evita piscar o tema errado
+applyPreferences(initial);
 const i18n = createI18n(initial.language);
 const storage = createDefaultStorageProvider();
 

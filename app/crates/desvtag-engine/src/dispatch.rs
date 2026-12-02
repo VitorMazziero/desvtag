@@ -33,6 +33,14 @@ fn error_response(
     }
 }
 
+#[cfg(not(feature = "advanced"))]
+fn feature_disabled() -> Outcome {
+    failure(
+        ErrorCode::InvalidInput,
+        vec![Issue::new("engine.feature_disabled", Severity::Error)],
+    )
+}
+
 /// Executa uma solicitação já tipada.
 #[must_use]
 pub fn handle_request(request: &EngineRequest) -> EngineResponse {
@@ -82,6 +90,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::DesignRcbdGenerate(req) => {
             match desvtag_core::designs::randomized_block::generate(req) {
                 Ok(result) => Outcome::Ok {
@@ -90,6 +99,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::DesignMixedGenerate(req) => {
             match desvtag_core::designs::mixed_levels::generate(req) {
                 Ok(result) => Outcome::Ok {
@@ -98,6 +108,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::DesignMixtureGenerate(req) => {
             match desvtag_core::designs::mixture::generate(req) {
                 Ok(result) => Outcome::Ok {
@@ -106,6 +117,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::DesignOptimalAnalyze(req) => {
             match desvtag_core::designs::optimal::model::analyze(req) {
                 Ok(result) => Outcome::Ok {
@@ -114,6 +126,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::DesignOptimalVariance(req) => {
             match desvtag_core::designs::optimal::variance::prediction_variance(req) {
                 Ok(result) => Outcome::Ok {
@@ -122,6 +135,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::DesignOptimalGenerate(req) => {
             match desvtag_core::designs::optimal::generate(req) {
                 Ok(result) => Outcome::Ok {
@@ -130,36 +144,53 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::ComparisonPaired(req) => match desvtag_core::comparisons::paired::compare(req) {
             Ok(result) => Outcome::Ok {
                 result: OperationResult::ComparisonPaired(Box::new(result)),
             },
             Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
         },
+        #[cfg(feature = "advanced")]
         Operation::ModelNonlinear(req) => match desvtag_core::models::nonlinear::fit(req) {
             Ok(result) => Outcome::Ok {
                 result: OperationResult::ModelNonlinear(Box::new(result)),
             },
             Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
         },
+        #[cfg(feature = "advanced")]
         Operation::PowerAnalyze(req) => match desvtag_core::power::analyze(req) {
             Ok(result) => Outcome::Ok {
                 result: OperationResult::PowerAnalyze(Box::new(result)),
             },
             Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
         },
+        #[cfg(feature = "advanced")]
         Operation::ModelMixed(req) => match desvtag_core::models::mixed::fit(req) {
             Ok(result) => Outcome::Ok {
                 result: OperationResult::ModelMixed(Box::new(result)),
             },
             Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
         },
+        #[cfg(feature = "advanced")]
         Operation::MixtureAnalyze(req) => match desvtag_core::models::mixture::analyze(req) {
             Ok(result) => Outcome::Ok {
                 result: OperationResult::MixtureAnalyze(Box::new(result)),
             },
             Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
         },
+        #[cfg(not(feature = "advanced"))]
+        Operation::DesignRcbdGenerate(_)
+        | Operation::DesignMixedGenerate(_)
+        | Operation::DesignMixtureGenerate(_)
+        | Operation::DesignOptimalAnalyze(_)
+        | Operation::DesignOptimalVariance(_)
+        | Operation::DesignOptimalGenerate(_)
+        | Operation::ComparisonPaired(_)
+        | Operation::ModelNonlinear(_)
+        | Operation::PowerAnalyze(_)
+        | Operation::ModelMixed(_)
+        | Operation::MixtureAnalyze(_) => feature_disabled(),
         Operation::DesignAnalyze(req) => {
             match desvtag_core::designs::analysis::analyze(req.as_ref()) {
                 Ok(result) => Outcome::Ok {
@@ -228,6 +259,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
             },
             Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
         },
+        #[cfg(feature = "advanced")]
         Operation::ComparisonProcedure(req) => {
             match desvtag_core::comparisons::procedures::compare(req) {
                 Ok(result) => Outcome::Ok {
@@ -236,6 +268,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::AnovaFactorial(req) => {
             match desvtag_core::models::factorial_anova::analyze(req) {
                 Ok(result) => Outcome::Ok {
@@ -244,6 +277,7 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(feature = "advanced")]
         Operation::AnovaFactorialGeometry(req) => {
             match desvtag_core::models::factorial_anova::diagnose(req) {
                 Ok(result) => Outcome::Ok {
@@ -252,6 +286,10 @@ pub fn handle_request(request: &EngineRequest) -> EngineResponse {
                 Err(CoreError::InvalidInput(issues)) => failure(ErrorCode::InvalidInput, issues),
             }
         }
+        #[cfg(not(feature = "advanced"))]
+        Operation::ComparisonProcedure(_)
+        | Operation::AnovaFactorial(_)
+        | Operation::AnovaFactorialGeometry(_) => feature_disabled(),
         Operation::SurfaceSelectModel(req) => match desvtag_core::surface::selection::select(req) {
             Ok(result) => Outcome::Ok {
                 result: OperationResult::SurfaceSelectModel(Box::new(result)),

@@ -1,6 +1,4 @@
-export { AnalysisSetup } from "./AnalysisSetup";
 export {
-  type AnalysisKind,
   analysisKind,
   buildDataset,
   buildOperation,
@@ -8,6 +6,9 @@ export {
   type CellError,
   designTermIds,
   inputSignature,
+  isSurfaceDesign,
   responseTerms,
+  splitLevels,
   surfaceFactors,
+  surfaceTerms,
 } from "./buildRequest";

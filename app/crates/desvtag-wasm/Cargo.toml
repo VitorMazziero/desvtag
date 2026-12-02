@@ -11,8 +11,12 @@ authors.workspace = true
 [lib]
 crate-type = ["cdylib", "rlib"]
 
+[features]
+default = []
+advanced = ["desvtag-engine/advanced"]
+
 [dependencies]
-desvtag-engine = { workspace = true }
+desvtag-engine = { path = "../desvtag-engine", default-features = false }
 wasm-bindgen = { workspace = true }
 
 [lints]

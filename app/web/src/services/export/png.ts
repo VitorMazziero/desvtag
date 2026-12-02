@@ -1,6 +1,4 @@
-import { embedFigureFonts } from "./figureFonts";
-
-// SVG → PNG no navegador (U16) e inserção de metadados em um chunk `tEXt`.
+// SVG → PNG in browser with tEXt metadata chunk.
 
 const PNG_SIGNATURE = [0x89, 0x50, 0x4e, 0x47, 0x0d, 0x0a, 0x1a, 0x0a];
 
@@ -57,9 +55,7 @@ export async function svgToPng(
   height: number,
   scale = 2,
 ): Promise<Uint8Array> {
-  const url = URL.createObjectURL(
-    new Blob([await embedFigureFonts(svg)], { type: "image/svg+xml;charset=utf-8" }),
-  );
+  const url = URL.createObjectURL(new Blob([svg], { type: "image/svg+xml;charset=utf-8" }));
   try {
     const image = new Image();
     image.decoding = "sync";

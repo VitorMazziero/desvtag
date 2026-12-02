@@ -1,5 +1,4 @@
-// Exportação de tabelas (CSV e XLSX) com proveniência, no formato e no idioma das preferências de
-// exportação. O motor escreve o XLSX; o CSV é montado em `services/export/csv.ts`.
+// Table export helpers (CSV & XLSX via Rust engine).
 import { useTranslation } from "react-i18next";
 import { useEngine } from "../../services/engine/EngineContext";
 import {
@@ -29,10 +28,8 @@ export function useTableExport(metadata: Record<string, string> | null, fileBase
       dialect === EXCEL_PT ? "excel-pt (; e vírgula decimal)" : "technical (, e ponto decimal)",
   };
   return {
-    /** Grava a tabela em CSV; devolve o arquivo salvo ou `null` se o usuário cancelou. */
     exportCsv: (suffix: string, header: string[], rows: Cell[][]) =>
       storage.exportFile(utf8(toCsv(header, rows, meta, dialect)), `${fileBase}-${suffix}.csv`),
-    /** Grava a tabela em XLSX (com a planilha de proveniência). */
     exportXlsx: async (suffix: string, sheet: string, header: string[], rows: Cell[][]) =>
       storage.exportFile(
         await writeXlsx(

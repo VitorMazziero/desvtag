@@ -1,5 +1,8 @@
 {
   "issues": {
+    "engine": {
+      "feature_disabled": "This advanced method is not enabled in the streamlined v0.5 build."
+    },
     "dataset": {
       "duplicate_factor_id": "Two factors have the same identifier.",
       "duplicate_response_id": "Two responses have the same identifier.",

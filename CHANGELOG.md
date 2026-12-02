@@ -7,6 +7,13 @@ Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 - Aceite do Google Drive com contas reais em web e Windows, publicação da nova URL e verificação dos canais de atualização. As decisões sobre edição simultânea e cobertura do Protimiza seguem no [plano da v0.4](docs/planos-execucao/plano-v0.4.md).
 - Windows 11: a validação não será realizada (decisão do usuário, 2026-11-02).
 
+## [0.5.0] — 2026-12-02
+
+- **Redução de escopo e fluxo simplificado:** interface reconstruída em torno de um cabeçalho único enxuto, biblioteca local «Meus Experimentos» (IndexedDB + `.desvtag`/`.enzitag`), dois temas (`Soft Light` e `Modern Dark`), bilíngue (PT-BR e EN) e três exemplos iniciais curados.
+- **Fluxo DOE / Superfície de Resposta em 4 etapas lineares:** (1) Variáveis e Respostas em tabela única com níveis `-1`, `0` automático e `+1`; (2) Metodologia em acordeão (`DCCR/CCRD`, `FCD`, Fatorial Completo `2ᵏ`, `Box–Behnken` para 3–5 fatores, Fatorial Fracionário `FFD`, `Plackett–Burman` e Personalizado); (3) Experimentos com alternância Real/Codificado, formatação limpa, colagem direta do Excel e importação/exportação CSV/XLSX; (4) Resultados imediatos sem tela intermediária de configuração, com caixas de seleção diretamente na tabela de regressão, equações codificada e real copiáveis, Pareto e Experimental × Predito lado a lado (tanto em triagem quanto em superfície), ANOVA unificada com Falta de Ajuste e Erro Puro, contornos 2D, superfície 3D e otimização simplificada por desejabilidade.
+- **Modo complementar de Comparação de Tratamentos (ANOVA de um fator + Tukey):** fluxo enxuto em 3 etapas com gráfico de médias e letras de Tukey (`a, b, c`), tabelas de resumo/ANOVA/pares e diagnósticos recolhíveis.
+- **Enxugamento de código e pacote:** remoção das telas de misturas, planejamentos ótimos, níveis mistos, modelos mistos/medidas repetidas, ajuste não linear, potência, Google Drive, comentários, 4 temas excedentes, `docx` e `pdfmake` (substituídos por exportação direta SVG/PNG, CSV/XLSX e impressão vetorial `@media print`). Os módulos científicos validados permanecem preservados em `desvtag-core` atrás da característica Cargo `advanced` em `desvtag-engine`/`desvtag-wasm`.
+
 ## [0.4.1] — em preparação
 
 - A tela inicial deixa de ter o cartão «Projetos recentes». Os exemplos (01–04 e 06–19) abrem por **Extras → Exemplos**, em uma janela com título e descrição de cada um. No Windows, os projetos recentes passam para o menu **Arquivo**.

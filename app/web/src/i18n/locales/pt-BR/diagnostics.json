@@ -1,5 +1,8 @@
 {
   "issues": {
+    "engine": {
+      "feature_disabled": "Este método avançado não está habilitado na compilação enxuta v0.5."
+    },
     "dataset": {
       "duplicate_factor_id": "Há dois fatores com o mesmo identificador.",
       "duplicate_response_id": "Há duas respostas com o mesmo identificador.",

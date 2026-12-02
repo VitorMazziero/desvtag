@@ -52,9 +52,11 @@ export function scatterChart(
   mode: PaintMode,
   format: (v: number) => string,
 ): string {
-  const frame: Frame = { ...DEFAULT_FRAME, bottom: 100 };
-  if (spec.reference === "identity")
-    frame.height = frame.width - frame.left - frame.right + frame.top + frame.bottom;
+  const frame: Frame = { ...DEFAULT_FRAME, bottom: 84 };
+  if (spec.reference === "identity") {
+    frame.width = 560;
+    frame.height = 420;
+  }
   const xs = spec.points.map((p) => p.x);
   const ys = spec.points.map((p) => p.y);
   const xMin = Math.min(...xs, ...(spec.reference === "identity" ? ys : []));

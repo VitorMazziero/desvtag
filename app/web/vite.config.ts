@@ -38,7 +38,6 @@ export default defineConfig({
     rollupOptions: {
       input: {
         index: fileURLToPath(new URL("./index.html", import.meta.url)),
-        picker: fileURLToPath(new URL("./drive-picker.html", import.meta.url)),
       },
     },
   },

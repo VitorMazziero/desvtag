@@ -1,45 +1,32 @@
-/* Modern Dark: tokens do prompt Modern Dark (docs/temas/prompts/modern-dark.txt). */
+/* Modern Dark: refined high-contrast palette matching DesvTAG v0.5 clean geometry. */
 [data-theme="modern-dark"] {
   color-scheme: dark;
-  --color-ground: #050505;
-  --color-ground-muted: #0e0e0e;
-  --color-panel: #0e0e0e;
-  --color-ink: #f2f2f2;
-  --color-ink-secondary: #a6a9ad;
-  --color-rule: #303030;
-  --color-action: #f2f2f2;
-  --color-on-action: #0a0a0a;
-  --color-action-hover: #ffffff;
-  --color-accent-text: #3fd6c6;
-  --color-ok: #3fd6c6;
-  --color-focus: #f2f2f2;
+  --color-ground: #101215;
+  --color-ground-muted: #1e232a;
+  --color-panel: #171b21;
+  --color-input: #222831;
+  --color-ink: #f1f5f9;
+  --color-ink-secondary: #9aa5b4;
+  --color-rule: #343c47;
+  --color-action: #38bdf8;
+  --color-on-action: #08121a;
+  --color-action-hover: #7dd3fc;
+  --color-accent-text: #38bdf8;
+  --color-ok: #34d399;
+  --color-focus: #38bdf8;
   --font-display: "Geist Sans", "Helvetica Neue", Arial, sans-serif;
   --font-body: "Geist Sans", "Helvetica Neue", Arial, sans-serif;
   --font-mono: "Geist Mono", "SFMono-Regular", Menlo, monospace;
-  --display-tracking: -0.03em;
-  --radius-panel: 6px;
-  --radius-control: 999px;
+  --display-tracking: -0.015em;
+  --heading-weight: 500;
+  --leading-body: 1.6;
+  --radius-panel: 12px;
+  --radius-control: 8px;
   --shadow-panel: none;
   --motion-duration: 120ms;
   --motion-ease: ease-out;
-}
-
-/* ET27: optical compensation for this font family. */
-:root[data-theme="modern-dark"] {
-  --heading-weight: 500;
-  --display-tracking: -0.015em;
-  --leading-body: 1.6;
-}
-
-/* ET27 T04: work surfaces and scientific roles. */
-:root[data-theme="modern-dark"] {
-  --color-ground: #101215;
-  --color-ground-muted: #24282e;
-  --color-panel: #191c21;
-  --color-input: #24282e;
-  --color-rule: #626a75;
-  --chart-series: #6ed7ff;
-  --chart-reference: #ffce75;
-  --chart-uncertainty: #b8a8eb;
-  --chart-grid: #39414d;
+  --chart-series: #38bdf8;
+  --chart-reference: #fbbf24;
+  --chart-uncertainty: #a78bfa;
+  --chart-grid: #2e3642;
 }

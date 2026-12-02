@@ -6,7 +6,7 @@
 
 DesvTAG continues EnziTAG Optima, developed with the EnziTAG research group. It guides researchers and students through experimental design, data analysis, treatment comparisons and process optimization.
 
-**Development version.** The v0.4 migration to DesvTAG is in progress. The app continues to open `.enzitag` projects. See the [v0.4 plan](docs/planos-execucao/plano-v0.4.md), [method coverage](docs/produto/matriz-cobertura.md) and [version history](CHANGELOG.md).
+**Development version (v0.5).** v0.5 focuses on a streamlined 4-step DOE / Response Surface workflow and One-Way ANOVA + Tukey treatment comparison, saving `.desvtag` projects while opening legacy `.enzitag` files. See [method coverage](docs/produto/matriz-cobertura.md) and [version history](CHANGELOG.md).
 
 ## Run locally (browser)
 
@@ -30,15 +30,14 @@ Open `http://localhost:4173`. Reproducible examples are in [`examples/`](example
 
 - An intuitive interface for beginners, with user-defined factors and responses.
 - Portuguese and English from the start, on Windows and in the browser.
-- Initial Modern Dark, Professional and Soft Light themes, with the EnziTAG palette for Soft Light.
-- The full Protimiza method catalogue, extended with the methods discussed for DesvTAG.
-- Experimental design and analysis of previously collected data.
-- Treatment comparisons, including Tukey and compact letter displays in charts.
-- 3D response surfaces, contour plots, effects, interactions and residual diagnostics.
-- Single-response and multiple-response optimization.
+- Two themes (`Soft Light` with the EnziTAG palette and `Modern Dark`).
+- Factorial and response surface designs (CCRD, FCD, Full Factorial `2ᵏ`, Box–Behnken, Fractional Factorial, Plackett–Burman, and Custom).
+- Experimental design and analysis of collected data, with direct spreadsheet paste and CSV/XLSX import.
+- Treatment comparisons (One-Way ANOVA + Tukey with compact letter displays in charts).
+- 3D response surfaces, 2D contour plots, Pareto charts, Experimental × Predicted plots, and ANOVA with lack of fit and pure error.
+- Single-response and multiple-response desirability optimization.
 - Short explanations alongside results.
-- Local project opening and saving without signing in.
-- Optional Google Drive integration, with projects stored in each user’s account.
+- 100% local usage with an in-browser experiment library and `.desvtag` project files without signing in.
 
 These items describe the intended product. Methods will be implemented and validated progressively.
 

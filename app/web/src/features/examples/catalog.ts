@@ -1,23 +1,21 @@
-// Catálogo dos exemplos distribuíveis (pasta `examples/` do repositório). Cada projeto é empacotado
-// como recurso estático (`no-inline`: o CSP do aplicativo para Windows não permite `fetch` de
-// `data:`) e só é baixado quando a pessoa escolhe abri-lo. O exemplo 05 (dados reais
-// do grupo, PD-16) não é distribuído e fica de fora.
-
+// Curated starter examples bundled as static URLs (CSP-safe in Tauri & browser).
 import { EXAMPLE_IDS, type ExampleId } from "./ids";
 
 const urls = import.meta.glob<string>(
-  ["../../../../../examples/*/*.enzitag", "!../../../../../examples/05-kLa/*"],
+  [
+    "../../../../../examples/01-enzimas-quatro-condicoes/*.enzitag",
+    "../../../../../examples/02-triagem-meio-cultivo/*.enzitag",
+    "../../../../../examples/03-superficie-meio-cultivo/*.enzitag",
+  ],
   { query: "?url&no-inline", import: "default", eager: true },
 );
 
 export interface ExampleEntry {
   id: ExampleId;
-  /** Nome do arquivo do projeto (sem a pasta). */
   fileName: string;
   url: string;
 }
 
-/** Exemplos disponíveis nesta compilação, na ordem do catálogo. */
 export function availableExamples(): ExampleEntry[] {
   const entries: ExampleEntry[] = [];
   for (const id of EXAMPLE_IDS) {

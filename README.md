@@ -6,7 +6,7 @@
 
 DesvTAG é a continuação do EnziTAG Optima, desenvolvido junto ao grupo de pesquisa EnziTAG. O aplicativo orienta pesquisadores e estudantes no planejamento e na análise de experimentos, na comparação de tratamentos e na otimização de processos.
 
-**Versão em desenvolvimento.** A v0.4 salva novos arquivos de projeto com a extensão `.desvtag` e abre os projetos históricos `.enzitag`. Consulte o [plano da v0.4](docs/planos-execucao/plano-v0.4.md), a [matriz de métodos](docs/produto/matriz-cobertura.md) e o [histórico de versões](CHANGELOG.md).
+**Versão em desenvolvimento (v0.5).** A v0.5 reúne o fluxo linear de DOE / Superfície de Resposta em 4 etapas e a comparação de tratamentos (ANOVA de um fator + Tukey), salva projetos em `.desvtag` e abre arquivos históricos `.enzitag`. Consulte a [matriz de métodos](docs/produto/matriz-cobertura.md) e o [histórico de versões](CHANGELOG.md).
 
 ## Executar localmente (navegador)
 
@@ -30,15 +30,14 @@ Abra `http://localhost:4173`. Os exemplos reproduzíveis estão em [`examples/`]
 
 - Interface intuitiva para usuários iniciantes, com fatores e respostas definidos pelo usuário.
 - Português e inglês desde o início, no Windows e no navegador.
-- Seis temas (Soft Light, Modern Dark, Professional, Industrial, Organic e Clay), com paleta EnziTAG no Soft Light.
-- Catálogo completo do Protimiza, acrescido dos métodos discutidos para o DesvTAG.
-- Planejamento de experimentos e análise de dados já coletados.
-- Comparações de tratamentos, incluindo Tukey e letras nos gráficos.
-- Superfícies 3D, contornos, efeitos, interações e diagnóstico de resíduos.
-- Otimização de uma ou várias respostas.
+- Dois temas (`Soft Light` com paleta EnziTAG e `Modern Dark`).
+- Planejamentos fatoriais e de superfície de resposta (DCCR/CCRD, FCD, Fatorial Completo `2ᵏ`, Box–Behnken, Fatorial Fracionário, Plackett–Burman e Personalizado).
+- Planejamento de experimentos e análise de dados já coletados, com colagem direta de planilhas e importação CSV/XLSX.
+- Comparações de tratamentos (ANOVA de um fator + Tukey com letras nos gráficos).
+- Superfícies 3D, contornos 2D, gráfico de Pareto, Experimental × Predito e ANOVA com falta de ajuste e erro puro.
+- Otimização de uma ou várias respostas por desejabilidade.
 - Explicações curtas junto aos resultados.
-- Uso local com abertura e salvamento de projetos sem login.
-- Google Drive opcional, com projetos na conta de cada usuário.
+- Uso 100% local com biblioteca no navegador e salvamento de projetos `.desvtag` sem login.
 
 Esses itens descrevem o produto pretendido. A cobertura de métodos será implementada e validada progressivamente.
 

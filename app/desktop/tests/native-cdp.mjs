@@ -81,7 +81,7 @@ try {
     if (!page) await sleep(200);
   }
   if (!page) throw new Error("Nenhuma página do WebView2 encontrada");
-  await page.locator("header.app-header").waitFor({ state: "visible", timeout: 60_000 });
+  await page.locator("header.v05-topbar, header.app-header").first().waitFor({ state: "visible", timeout: 60_000 });
   console.log("Página:", page.url());
   if (process.env.NATIVE_OPTIMAL_EVIDENCE) {
     const { runOptimalCheck } = await import("./native-optimal-check.mjs");
@@ -117,12 +117,14 @@ try {
           requestJson,
         ),
     });
-    await runPdfCheck(page, exportDir);
-    if (process.env.NATIVE_ET27_EVIDENCE)
-      await runPolishCheck(page, exportDir, process.env.NATIVE_ET27_EVIDENCE);
-    await runV03Check(page, exportDir);
-    if (process.env.NATIVE_ET22_EVIDENCE)
-      await runFamiliesCheck(page, exportDir, process.env.NATIVE_ET22_EVIDENCE);
+    if (process.env.NATIVE_LEGACY_CHECKS === "1") {
+      await runPdfCheck(page, exportDir);
+      if (process.env.NATIVE_ET27_EVIDENCE)
+        await runPolishCheck(page, exportDir, process.env.NATIVE_ET27_EVIDENCE);
+      await runV03Check(page, exportDir);
+      if (process.env.NATIVE_ET22_EVIDENCE)
+        await runFamiliesCheck(page, exportDir, process.env.NATIVE_ET22_EVIDENCE);
+    }
   }
   if (process.env.NATIVE_ET23_EVIDENCE)
     await runRepeatedCheck(page, exportDir, process.env.NATIVE_ET23_EVIDENCE);
