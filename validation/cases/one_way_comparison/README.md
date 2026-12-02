@@ -15,4 +15,4 @@ Regeneração (ambiente de `validation/tools/requirements.txt`):
 python validation/tools/make_comparison_cases.py <pasta com os .dat de ANOVA do NIST>
 ```
 
-Os `.dat` (domínio público) estão em <https://www.itl.nist.gov/div898/strd/anova/>. As exigências por conjunto vêm de `validation/tools/anova_min_lre.json` (piso do medido menos 1 dígito, no máximo 13). Discussão (valores certificados × binários de 64 bits): [ANOVA de um fator](../../../docs/metodos/anova-um-fator.md#10-validação).
+Os `.dat` (domínio público) estão em <https://www.itl.nist.gov/div898/strd/anova/>. As exigências por conjunto vêm de `validation/tools/anova_min_lre.json` (piso do medido menos 1 dígito, no máximo 13). Discussão (valores certificados × binários de 64 bits): ANOVA de um fator.

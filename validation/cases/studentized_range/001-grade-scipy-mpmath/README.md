@@ -16,7 +16,7 @@ SciPy 1.18.1 (`stats.studentized_range`: `isf`, `cdf`, `sf`). A própria referê
 
 ## Resultados esperados e tolerâncias
 
-`expected.json`: erro absoluto de `cdf` e `sf` ≤ 2e-12; erro relativo do quantil ≤ 1e-9. Medido: 5,05e-13 e 5,5e-12 ([método](../../../../docs/metodos/amplitude-studentizada.md#10-validação)).
+`expected.json`: erro absoluto de `cdf` e `sf` ≤ 2e-12; erro relativo do quantil ≤ 1e-9. Medido: 5,05e-13 e 5,5e-12 (método).
 
 ## Diferenças admitidas
 

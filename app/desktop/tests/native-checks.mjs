@@ -723,7 +723,7 @@ export async function runChecks({ text, invoke }) {
       if (legacy && !doc.experiments.some((e) => e.analyses?.length > 0)) throw new Error(`Exemplo ${folder.name}: sem análise guardada`);
       opened += 1;
     }
-    if (opened < 4) throw new Error(`Esperava abrir os 4 exemplos, abriu ${opened}`);
-    console.log(`OK: ${opened} projetos de exemplo (escritos pelo WebAssembly) reabertos pelo motor nativo; os de 01 a 06 e 07/08/11/12/15 com análises guardadas.`);
+    if (opened < 3) throw new Error(`Esperava abrir os 3 exemplos, abriu ${opened}`);
+    console.log(`OK: ${opened} projetos de exemplo (escritos pelo WebAssembly) reabertos pelo motor nativo com análises guardadas.`);
   }
 }

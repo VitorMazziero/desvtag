@@ -16,7 +16,7 @@ Sintéticos, gerados com semente fixa (`numpy.random.default_rng(14)`) a partir 
 
 ## Referência independente
 
-NumPy 2.5.4 (`lstsq`, inversa de XᵀX), SciPy 1.18.1 (`stats.t`, `stats.f`); Lenth e falta de ajuste implementados em Python pela definição ([método](../../../../docs/metodos/fatorial-dois-niveis.md)). O teste de curvatura por termo indicador é conferido contra a fórmula clássica (Montgomery) quando o modelo é saturado nos pontos fatoriais.
+NumPy 2.5.4 (`lstsq`, inversa de XᵀX), SciPy 1.18.1 (`stats.t`, `stats.f`); Lenth e falta de ajuste implementados em Python pela definição (método). O teste de curvatura por termo indicador é conferido contra a fórmula clássica (Montgomery) quando o modelo é saturado nos pontos fatoriais.
 
 ## Resultados esperados e tolerâncias
 

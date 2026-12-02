@@ -16,7 +16,7 @@ Sintéticos, gerados com semente fixa (`numpy.random.default_rng`) a partir de s
 
 ## Referência independente
 
-NumPy 2.5.4 (`lstsq`, inversa de XᵀX), SciPy 1.18.1 (`t`); desejabilidades de Derringer e Suich; **busca exaustiva** na malha da região (intervalo observado de cada fator e alavancagem de predição não superior à maior dos ensaios), sem algoritmo de otimização. [Método](../../../../docs/metodos/desejabilidade.md) e [busca](../../../../docs/metodos/busca-otimizacao.md).
+NumPy 2.5.4 (`lstsq`, inversa de XᵀX), SciPy 1.18.1 (`t`); desejabilidades de Derringer e Suich; **busca exaustiva** na malha da região (intervalo observado de cada fator e alavancagem de predição não superior à maior dos ensaios), sem algoritmo de otimização. Método e busca.
 
 ## Resultados esperados e tolerâncias
 

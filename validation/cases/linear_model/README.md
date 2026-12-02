@@ -16,4 +16,4 @@ python validation/tools/make_regression_cases.py <pasta com os .dat do NIST>
 python validation/tools/make_model_cases.py
 ```
 
-Os arquivos `.dat` do NIST (domínio público) estão em <https://www.itl.nist.gov/div898/strd/lls/data/LINKS/DATA/>. Valores medidos e discussão (Filip, Wampler5): [especificação](../../../docs/metodos/regressao-linear.md#10-validação).
+Os arquivos `.dat` do NIST (domínio público) estão em <https://www.itl.nist.gov/div898/strd/lls/data/LINKS/DATA/>. Valores medidos e discussão (Filip, Wampler5): especificação.

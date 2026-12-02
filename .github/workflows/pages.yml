@@ -1,9 +1,10 @@
 name: Pages
 
-# Publica a versão web (build estática) no GitHub Pages. Disparo MANUAL: a publicação da versão web
-# é uma decisão do mantenedor (ver docs/distribuicao/publicacao.md).
+# Publica a versão web (build estática) no GitHub Pages em cada tag de versão ou por disparo manual.
 on:
   workflow_dispatch:
+  push:
+    tags: ["v*"]
 
 permissions:
   contents: read
