@@ -8,13 +8,7 @@ import { tmpdir } from "node:os";
 import { resolve } from "node:path";
 import { pathToFileURL } from "node:url";
 import { setTimeout as sleep } from "node:timers/promises";
-import { runRepeatedCheck } from "./native-repeated-check.mjs";
-import { runAdvancedPowerCheck } from "./native-advanced-power-check.mjs";
-import { runFamiliesCheck } from "./native-families-check.mjs";
 import { runChecks } from "./native-checks.mjs";
-import { runPolishCheck } from "./native-polish-check.mjs";
-import { runPdfCheck } from "./native-pdf-check.mjs";
-import { runV03Check } from "./native-v03-check.mjs";
 
 const app = process.argv[2];
 if (!app) {
@@ -118,18 +112,28 @@ try {
         ),
     });
     if (process.env.NATIVE_LEGACY_CHECKS === "1") {
+      const { runPdfCheck } = await import("./native-pdf-check.mjs");
       await runPdfCheck(page, exportDir);
-      if (process.env.NATIVE_ET27_EVIDENCE)
+      if (process.env.NATIVE_ET27_EVIDENCE) {
+        const { runPolishCheck } = await import("./native-polish-check.mjs");
         await runPolishCheck(page, exportDir, process.env.NATIVE_ET27_EVIDENCE);
+      }
+      const { runV03Check } = await import("./native-v03-check.mjs");
       await runV03Check(page, exportDir);
-      if (process.env.NATIVE_ET22_EVIDENCE)
+      if (process.env.NATIVE_ET22_EVIDENCE) {
+        const { runFamiliesCheck } = await import("./native-families-check.mjs");
         await runFamiliesCheck(page, exportDir, process.env.NATIVE_ET22_EVIDENCE);
+      }
     }
   }
-  if (process.env.NATIVE_ET23_EVIDENCE)
+  if (process.env.NATIVE_ET23_EVIDENCE) {
+    const { runRepeatedCheck } = await import("./native-repeated-check.mjs");
     await runRepeatedCheck(page, exportDir, process.env.NATIVE_ET23_EVIDENCE);
-  if (process.env.NATIVE_ET24_EVIDENCE)
+  }
+  if (process.env.NATIVE_ET24_EVIDENCE) {
+    const { runAdvancedPowerCheck } = await import("./native-advanced-power-check.mjs");
     await runAdvancedPowerCheck(page, exportDir, process.env.NATIVE_ET24_EVIDENCE);
+  }
   if (process.env.NATIVE_UI_TABLES_EVIDENCE) {
     const { runUiTablesCheck } = await import("./native-ui-tables-check.mjs");
     await runUiTablesCheck(page, exportDir, process.env.NATIVE_UI_TABLES_EVIDENCE, child.pid);
