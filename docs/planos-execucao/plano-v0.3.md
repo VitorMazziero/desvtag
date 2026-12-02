@@ -29,7 +29,7 @@ Ao final da v0.3:
 | Dois logotipos na interface: manter só o do cabeçalho (retirar o da tela inicial) | Verificação do usuário (2026-11-02) | ET21-T08 |
 | Ao avançar de etapa, a interface deve voltar ao topo de forma orgânica (rolagem suave e foco no título) | Verificação do usuário (2026-11-02) | ET21-T09 |
 | Guia de resultados | ET11-T14 | ET14 |
-| Conferência da opção CCD e do rótulo no Protimiza | PD-05; decisões aprovadas §15, item 5 | ET14 (depende do usuário) |
+| Conferência da opção CCD e do rótulo na referência funcional | PD-05; decisões aprovadas §15, item 5 | ET14 (depende do usuário) |
 | Sementes acima de 2⁵³ no navegador (precisão do JavaScript) | ET11, descoberta 9 | ET14 |
 | Família de fonte da figura e hachura no PDF | DT-0020 (limitações aceitas) | ET14 (melhoria; aceitas até lá) |
 | Níveis mistos | F09a | [ET15](concluidos/et15-niveis-mistos-e-misturas.md) |
@@ -76,7 +76,7 @@ Ao final da v0.3:
 |---|---|---|
 | ET13 Planilha de coleta | **Concluída** | — |
 | ET21 Espaçamento, logotipo único e rolagem | **Quase concluída** (T01 parcial, T04 e T06 pendentes: revisão tela a tela fora das telas medidas e inspeção no WebView2) | Capturas antes/depois e conferência no aplicativo instalado |
-| ET14 Itens adiados | **Em andamento** (T01, T04–T07 e T09 feitas) | T02 (depende do usuário: capturas do Protimiza) e T03 (seleção de modelos para efeitos de dois níveis) |
+| ET14 Itens adiados | **Em andamento** (T01, T04–T07 e T09 feitas) | T02 (depende do usuário: capturas da referência funcional) e T03 (seleção de modelos para efeitos de dois níveis) |
 | ET15 Níveis mistos e misturas | **Em andamento** (níveis mistos e misturas feitos e validados) | Limites superiores, otimização no simplex, guarda da análise de misturas no projeto, exemplos; estimabilidade em fracionários de níveis mistos |
 | ET16 Planejamentos ótimos | **Em andamento** (D e I-ótimos, restrições e ampliação entregues e validados) | Exemplo, verificação nativa, blocos na ampliação, gráfico de variância de predição |
 | ET17 Modelos mistos e medidas repetidas | **Em andamento** (pareados e modelo misto de simetria composta entregues e validados) | AR(1) e não estruturada, testes F multi-gl, resultados guardados no projeto, exemplos |
@@ -89,7 +89,7 @@ Ao final da v0.3:
 | Pendência | Etapa | O que o usuário precisa fazer |
 |---|---|---|
 | Publicar a v0.1.0 (release em rascunho) e a v0.2.0 | ET14-T01 | Publicar os releases; sem isso a atualização ponta a ponta não pode ser verificada |
-| PD-05 — conferência da opção CCD no Protimiza | ET14-T06 | Gerar no serviço uma matriz CCD com parâmetros combinados e enviar as capturas para `referencias/` (local) |
+| PD-05 — conferência da opção CCD na referência funcional | ET14-T06 | Gerar no serviço uma matriz CCD com parâmetros combinados e enviar as capturas para `referencias/` (local) |
 | PD-09 — cliente OAuth do Google | ET19-T01 | Criar o projeto no Google Cloud, a tela de consentimento e os clientes web e desktop; informar apenas os identificadores públicos |
 | PD-13 — domínio próprio | ET20 | Decidir se haverá domínio e registrá-lo; sem decisão, o endereço continua o do GitHub Pages |
 | Safari | ET20 | Disponibilizar um Mac com Safari, ou aceitar a verificação apenas com WebKit do Playwright (registrada como tal) |

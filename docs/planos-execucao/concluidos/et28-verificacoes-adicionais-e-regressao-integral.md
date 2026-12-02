@@ -6,7 +6,7 @@
 | Versão-alvo | v0.4.0 experimental |
 | Fases do roteiro | Fechamento da v0.4 |
 | Marco | Candidata de distribuição |
-| Depende de | ET22–ET26, blocos 01–09 e, em parte, decisões do usuário (edição simultânea, Protimiza, publicação) |
+| Depende de | ET22–ET26, blocos 01–09 e, em parte, decisões do usuário (edição simultânea, ferramenta de referência, publicação) |
 | Módulos | Transversal (núcleo, projeto, interface, exportação, Windows) |
 | Ativado em | 2026-11-05 |
 | Concluído em | 2026-11-06 (local) |
@@ -17,7 +17,7 @@ Conferir individualmente os achados abertos da auditoria (AU-B10–B22, AU-P05, 
 
 ## 2. Escopo
 
-Verificação dos achados; seleção de modelos de dois níveis em fracionários e Plackett–Burman; orçamento integrado de tempo e memória (AU-P05); interface com conteúdo grande (AU-U09); regressão das etapas antigas, compatibilidade de arquivos, CI e verificação nativa; instalador e testes dos canais de atualização; decisão da edição simultânea e inventário do Protimiza (dependem do usuário).
+Verificação dos achados; seleção de modelos de dois níveis em fracionários e Plackett–Burman; orçamento integrado de tempo e memória (AU-P05); interface com conteúdo grande (AU-U09); regressão das etapas antigas, compatibilidade de arquivos, CI e verificação nativa; instalador e testes dos canais de atualização; decisão da edição simultânea e inventário da referência funcional (dependem do usuário).
 
 ## 3. Entradas e referências
 
@@ -36,7 +36,7 @@ Aceites dos achados seguem a coluna «Aceite» da §9 do plano da versão. Cada 
 - [x] **T05 — Interface com conteúdo grande (AU-U09).** Projeto vazio e preenchido, lateral aberta/recolhida, importação e resultados longos; seis temas.
 - [x] **T06 — Regressão integral e qualidade da evidência (AU-Q01–Q03).** Matriz de navegadores, verificação nativa, identidade fonte/dist/WASM/executável, adversos e invariantes científicos.
 - [x] **T07 — Instalador e canais de atualização.** Preparar o instalador e os testes; a publicação necessária ao teste real exige autorização expressa.
-- [~] **T08 — Itens do usuário.** Caminho da edição simultânea (PD-14) e inventário do Protimiza (PD-05).
+- [~] **T08 — Itens do usuário.** Caminho da edição simultânea (PD-14) e inventário da referência funcional (PD-05).
 - [x] **T09 — Aceite.** Todos os achados com estado registrado e pendências externas discriminadas.
 
 ## 6. Entregas e critérios de conclusão
@@ -131,6 +131,6 @@ Defeito real encontrado e corrigido (AU-U11): o título «Sequência sugerida de
 
 2026-11-06. **T07 preparada localmente (sem publicação).** Instalador NSIS gerado e inspecionado (19.177.722 bytes; metadados e identificador de produção conferidos; sem automação embutida; sem assinatura Authenticode, como esperado); testes das regras dos canais (4) e de versão única passam. **Defeito de distribuição encontrado e corrigido:** o `release.yml` não injetava `GOOGLE_DESKTOP_CLIENT_SECRET`, deixando o Drive do Windows indisponível no instalador publicado; agora injeta o segredo do GitHub e avisa quando falta. O roteiro de publicação e de teste dos canais experimental e estável, com responsável por passo, está em `docs/distribuicao/publicacao.md` («Preparação da publicação da v0.4.0»). **Não verificado:** instalação/desinstalação (o instalador não foi executado nesta máquina para preservar o aplicativo instalado), assinatura minisign, `channels.yml` e a atualização real 0.3.0 → 0.4.0 nos dois canais, SmartScreen e Windows 11; tudo isso depende de publicação autorizada.
 
-2026-11-06. **T08, itens do usuário (apresentados; sem resposta presumida).** Edição simultânea (PD-14), perguntas da §9 da especificação: (1) qual caminho — A (mesclagem de três vias no arquivo do Drive, sem tempo real; recomendado), A depois B (registro de operações em arquivo compartilhado) ou direto C (tempo real com retransmissor); (2) haverá infraestrutura própria de sinalização e quem arca com o custo (sem isso o caminho C não existe); (3) é aceitável a mudança de esquema (revisão com vários pais, `schemaVersion` 2) na versão que trouxer a colaboração; (4) nas observações, «última gravação vence» com aviso basta ou é preciso edição colaborativa de texto; (5) prioridade frente às demais evoluções. Protimiza (PD-05): o rótulo CCD já foi conferido; falta o inventário das funções internas, que só pode ser feito com capturas das telas ainda não vistas, se houver interesse em cobertura integral. Nenhuma implementação do caminho A foi iniciada.
+2026-11-06. **T08, itens do usuário (apresentados; sem resposta presumida).** Edição simultânea (PD-14), perguntas da §9 da especificação: (1) qual caminho — A (mesclagem de três vias no arquivo do Drive, sem tempo real; recomendado), A depois B (registro de operações em arquivo compartilhado) ou direto C (tempo real com retransmissor); (2) haverá infraestrutura própria de sinalização e quem arca com o custo (sem isso o caminho C não existe); (3) é aceitável a mudança de esquema (revisão com vários pais, `schemaVersion` 2) na versão que trouxer a colaboração; (4) nas observações, «última gravação vence» com aviso basta ou é preciso edição colaborativa de texto; (5) prioridade frente às demais evoluções. ferramenta de referência (PD-05): o rótulo CCD já foi conferido; falta o inventário das funções internas, que só pode ser feito com capturas das telas ainda não vistas, se houver interesse em cobertura integral. Nenhuma implementação do caminho A foi iniciada.
 
 2026-11-06. **T09, aceite local da ET28.** Todo achado tem estado registrado na matriz (fechados: AU-B10–B22, AU-P05, AU-U09–U11; abertos de propósito por serem controles contínuos: AU-Q01–Q03; os 25 originais, fechados nas ET27/ET29 e cobertos pela regressão visual). Pendências externas: T08, ET26 T08 (contas reais), publicação e atualização real nos dois canais, Windows 11 e Safari. Plano movido para `concluidos/`; índice atualizado.

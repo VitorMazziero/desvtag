@@ -161,7 +161,7 @@ As fases são dependências de trabalho, não promessas de datas. As listas exec
 - Permitir fatores e respostas livres, níveis e unidades; apresentar custo de ensaios antes de gerar matrizes grandes.
 - Entregar regressão dos termos estimáveis, efeitos, interações quando suportadas, Pareto, observado versus predito e diagnósticos.
 - Documentar comportamento de desenhos saturados, ausência de erro residual, interação confundida e pontos centrais.
-- Completar inventário do Protimiza usando fontes disponíveis; esclarecer a opção rotulada CCD antes de associar-lhe uma matriz ou nome científico.
+- Completar inventário da referência funcional usando fontes disponíveis; esclarecer a opção rotulada CCD antes de associar-lhe uma matriz ou nome científico.
 
 **Concluída quando:** matrizes e propriedades (contagem, níveis, ortogonalidade quando esperada, geradores, codificação e aleatorização reprodutível) são verificadas independentemente; o fluxo PB funciona sem apresentar testes não estimáveis como válidos.
 
@@ -219,7 +219,7 @@ Esta fase possui entregas independentes; não tratar como uma única tarefa:
 | F09f — Não lineares | Modelo Monod inicial, parâmetros, limites, inicialização e identificabilidade | Soluções conhecidas, não convergência e incerteza documentadas |
 | F09g — Potência/precisão | Procedimentos por desenho/modelo, efeito e hipóteses declarados | Cálculo independente ou simulação com incerteza quantificada |
 
-**Concluída quando:** cada família aprovada no catálogo possui variante inicial documentada e validada; variantes adicionais ainda não entregues aparecem explicitamente na matriz de cobertura. Completar o inventário Protimiza continua necessário para afirmar cobertura integral dessa referência.
+**Concluída quando:** cada família aprovada no catálogo possui variante inicial documentada e validada; variantes adicionais ainda não entregues aparecem explicitamente na matriz de cobertura. Completar o inventário funcional continua necessário para afirmar cobertura integral dessa referência.
 
 ### F10 — Personalização e exportação completas
 

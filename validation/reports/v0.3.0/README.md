@@ -76,7 +76,7 @@ Todas as referências são **independentes do código Rust** (Python). Tolerânc
 | Drive: Windows (loopback + PKCE, chaveiro), fila persistente, compartilhamento por leitura real | **Adiados** |
 | Resultados de misturas, modelos mistos, saturação e potência | **Não são guardados no projeto** nem entram nos relatórios (calculados ao pedir) |
 | Seleção de modelos para efeitos de dois níveis (ET14-T03) | **Feita** (statsmodels em 4 fatoriais completos; paridade WebAssembly; E2E); **sem caso independente para fracionários e Plackett–Burman** → v0.4 |
-| Verificação do CCD com as capturas do Protimiza (ET14-T02) | **Feita**: a opção «CCD» é o fatorial completo com pontos centrais; contagens e matriz reproduzidas (`protimiza_counts.rs`) |
+| Verificação do CCD com as capturas da referência funcional (ET14-T02) | **Feita**: a opção «CCD» é o fatorial completo com pontos centrais; contagens e matriz reproduzidas (`surface_run_counts.rs`) |
 | Misturas: limites superiores, otimização no simplex; planejamentos ótimos: exemplo, blocos, gráfico de variância; modelos mistos: AR(1), não estruturada, F multi-gl; saturação: perfil de verossimilhança, NIST; potência: simulação | **Não feitos** |
 | Exemplos para os métodos da v0.3 | **Criados os 07 a 13** (misturas, Monod, níveis mistos, D-ótimo, medidas repetidas, potência, planilha de coleta), conferidos contra NumPy, SciPy ou `statsmodels` e abertos em E2E |
 | Verificação nativa no Windows 10 dos fluxos da v0.3 | **Feita** (ver «Verificações executadas»); falta o instalador NSIS da v0.3, construído na publicação |

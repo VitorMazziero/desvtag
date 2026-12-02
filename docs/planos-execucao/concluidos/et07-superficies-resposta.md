@@ -36,7 +36,7 @@ Entregar planejamentos e modelos de segunda ordem: compostos centrais (rotaciona
 ## 3. Entradas e referências
 
 - [Roteiro — F06](../roteiro-produto.md#f06--superfícies-de-resposta-e-planejamento-personalizado).
-- Inventário Protimiza e decisão sobre CCD registrados na [ET06](../concluidos/et06-fatoriais-plackett-burman.md).
+- Inventário funcional e decisão sobre CCD registrados na [ET06](../concluidos/et06-fatoriais-plackett-burman.md).
 - Referências de validação: pacote R rsm (`ccd`, `bbd`, ajuste de segunda ordem), pyDOE3, statsmodels e exemplos publicados.
 - Pendências: PD-04, PD-05 e PD-06 (renderização 3D).
 
@@ -44,7 +44,7 @@ Entregar planejamentos e modelos de segunda ordem: compostos centrais (rotaciona
 
 | Decisão | Pergunta | Candidatos a avaliar | Critérios |
 |---|---|---|---|
-| Parametrizações de α | Valores de α oferecidos | Rotacional (F^¼, F = pontos fatoriais), face centrada (α = 1), outras justificadas | Correspondência com a literatura e o Protimiza |
+| Parametrizações de α | Valores de α oferecidos | Rotacional (F^¼, F = pontos fatoriais), face centrada (α = 1), outras justificadas | Correspondência com a literatura e a referência funcional |
 | Box–Behnken | Números de fatores suportados e fonte das matrizes | Construções publicadas | Verificação independente das matrizes |
 | Renderização 3D | Desenho da superfície e exportação | Recurso 3D da biblioteca escolhida na ET05; three.js | Rotação acessível, exportação PNG, desempenho |
 | Métricas de ajuste | Métricas adicionais | R² de predição (PRESS) | Utilidade para iniciantes, referência |

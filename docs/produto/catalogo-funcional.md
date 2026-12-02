@@ -2,11 +2,11 @@
 
 **Estado:** vigente · **Atualizado em:** 2026-11-01
 
-Escopo aprovado em 2026-11-01: **todos os métodos existentes no Protimiza e os métodos e recursos já discutidos para o EnziTAG Optima**. Português e inglês são requisitos do produto desde o início.
+Escopo aprovado em 2026-11-01: **todos os métodos existentes na referência funcional e os métodos e recursos já discutidos para o EnziTAG Optima**. Português e inglês são requisitos do produto desde o início.
 
 **Situação:** catálogo de requisitos. Nenhum método listado está implementado ou validado nesta etapa. A sequência de implementação está no [roteiro do produto](../planos-execucao/roteiro-produto.md); a organização dos arquivos está no [mapa de módulos](../arquitetura/mapa-modulos.md). A versão-alvo e a situação de cada item ficam na [matriz de cobertura](matriz-cobertura.md).
 
-## Referência Protimiza
+## Referência funcional
 
 As capturas fornecidas mostram as seguintes opções de planejamento:
 
@@ -21,13 +21,13 @@ As capturas fornecidas mostram as seguintes opções de planejamento:
 
 Também aparecem cadastro de fatores e respostas, níveis e unidades, réplicas, pontos centrais, matriz experimental, valores codificados ou reais, seleção da resposta, regressão e seleção de termos, equação, erros-padrão, testes e valores-p, nível de significância, Pareto, experimental versus predito e ANOVA com regressão, resíduos, falta de ajuste, erro puro e R².
 
-O requisito de cobertura do Protimiza é integral. O inventário acima se baseia nas telas fornecidas; a área interna do serviço não foi autenticada nesta sessão. As funções que não aparecem nas capturas ainda precisam ser conferidas. Em particular, a captura rotulada CCD mostra uma contagem de ensaios sem explicitar a parte axial; matriz, fórmula e nomenclatura serão verificadas antes da implementação. Os rótulos e recomendações da referência não substituem a especificação estatística dos métodos.
+O requisito de cobertura da referência funcional é integral. O inventário acima se baseia nas telas fornecidas; a área interna do serviço não foi autenticada nesta sessão. As funções que não aparecem nas capturas ainda precisam ser conferidas. Em particular, a captura rotulada CCD mostra uma contagem de ensaios sem explicitar a parte axial; matriz, fórmula e nomenclatura serão verificadas antes da implementação. Os rótulos e recomendações da referência não substituem a especificação estatística dos métodos.
 
-### Inventário Protimiza (ET06)
+### Inventário funcional (ET06)
 
 **Estado:** inventário parcial · **Atualizado em:** 2026-11-01 · Pendência [PD-05](decisoes-pendentes.md)
 
-**Base e limite da conferência.** O inventário parte da lista de funções descrita acima (as capturas fornecidas na concepção). Nesta execução **não houve acesso** ao serviço Protimiza, às capturas originais nem ao acervo `referencias/` (que não é versionado); portanto nada abaixo foi conferido diretamente no serviço. Cada item é classificado como **conferido** (consta na descrição das capturas e está coberto e verificado no EnziTAG Optima), **coberto, sem conferência no serviço** (consta na descrição, mas a equivalência de rótulos e fórmulas não pôde ser comparada) ou **incerto** (pode existir, sem evidência disponível). A cobertura de produto continua **integral**: um item incerto não é removido do escopo.
+**Base e limite da conferência.** O inventário parte da lista de funções descrita acima (as capturas fornecidas na concepção). Nesta execução **não houve acesso** ao serviço de referência, às capturas originais nem ao acervo `referencias/` (que não é versionado); portanto nada abaixo foi conferido diretamente no serviço. Cada item é classificado como **conferido** (consta na descrição das capturas e está coberto e verificado no EnziTAG Optima), **coberto, sem conferência no serviço** (consta na descrição, mas a equivalência de rótulos e fórmulas não pôde ser comparada) ou **incerto** (pode existir, sem evidência disponível). A cobertura de produto continua **integral**: um item incerto não é removido do escopo.
 
 | Função da referência | Classe | Cobertura no EnziTAG Optima |
 |---|---|---|

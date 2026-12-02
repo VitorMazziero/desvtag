@@ -26,7 +26,7 @@ Entregar o caminho **Planejar experimento** para triagem: gerar fatoriais comple
 - Análise: efeitos e coeficientes (distinção explícita), erros-padrão, t, p quando estimáveis, Pareto, efeitos principais e interações quando suportadas, observado × predito, ANOVA e verificação de curvatura com pontos centrais.
 - Comportamento documentado para desenhos saturados, ausência de erro residual e interações confundidas.
 - U06: seletor com recomendação curta baseada em objetivo, número de fatores e orçamento de ensaios; opções; matriz de ensaios real/codificada; preenchimento dos resultados.
-- Inventário das funções do Protimiza não visíveis nas capturas e esclarecimento da opção rotulada CCD (PD-05).
+- Inventário das funções da referência funcional não visíveis nas capturas e esclarecimento da opção rotulada CCD (PD-05).
 
 **Não inclui**
 
@@ -36,7 +36,7 @@ Entregar o caminho **Planejar experimento** para triagem: gerar fatoriais comple
 ## 3. Entradas e referências
 
 - [Roteiro — F05](../roteiro-produto.md#f05--fatoriais-fracionários-e-plackettburman).
-- [Catálogo funcional — referência Protimiza](../../produto/catalogo-funcional.md#referência-protimiza).
+- [Catálogo funcional — referência funcional](../../produto/catalogo-funcional.md#referência-funcional).
 - Plackett, R. L.; Burman, J. P. (1946). The design of optimum multifactorial experiments. *Biometrika*, 33(4), 305–325.
 - Literatura de planejamento usada no laboratório disponível no acervo local `referencias/` (citar a obra na documentação pública, sem copiar o material).
 - Referências de validação: pacote R FrF2, pyDOE3 e exemplos publicados com resultados conhecidos.
@@ -61,21 +61,21 @@ Entregar o caminho **Planejar experimento** para triagem: gerar fatoriais comple
 - [x] **T06** — C16 `effects` (principais e interações); Pareto e observado × predito em `designs/analysis.rs`; C18 `design_facts` com interpretação de triagem.
 - [x] **T07** — U06 `DesignPanel.tsx` (seletor, opções e contagem), `RunMatrix.tsx`; exportação da matriz em CSV.
 - [x] **T08** — U07–U09: termos do modelo, resultados e gráficos de triagem.
-- [x] **T09** — Inventário Protimiza: listar funções conferidas, ausentes e incertas; registrar decisão sobre o rótulo CCD. *Parcial por limite de acesso:* sem acesso ao serviço, o inventário usa a descrição das capturas; ver [catálogo funcional](../../produto/catalogo-funcional.md#inventário-protimiza-et06).
+- [x] **T09** — Inventário funcional: listar funções conferidas, ausentes e incertas; registrar decisão sobre o rótulo CCD. *Parcial por limite de acesso:* sem acesso ao serviço, o inventário usa a descrição das capturas; ver [catálogo funcional](../../produto/catalogo-funcional.md#inventário-funcional-et06).
 - [x] **T10** — Exemplo sintético em `examples/`: triagem PB de componentes de meio de cultivo com pontos centrais ([exemplo 02](../../../examples/02-triagem-meio-cultivo/README.md)).
 - [x] **T11** — Validação de matrizes (contagem, níveis, ortogonalidade, geradores, codificação, aleatorização) e de análises contra referências independentes.
 - [x] **T12** — Documentação: `docs/metodos/fatorial-dois-niveis.md`, `fatorial-fracionario.md`, `plackett-burman.md`, `aleatorizacao.md`; fichas C11, C16, U06.
 
 ## 6. Entregas
 
-Planejamento e análise de triagem completos, exemplo PB e inventário Protimiza atualizado.
+Planejamento e análise de triagem completos, exemplo PB e inventário funcional atualizado.
 
 ## 7. Critérios de conclusão
 
 1. [x] Matrizes e propriedades (contagem, níveis, ortogonalidade quando esperada, geradores, codificação e aleatorização reprodutível) verificadas independentemente. *Evidência:* `tests/design_validation.rs` contra enumeração em Python, força bruta em GF(2), Hadamard com NumPy e PCG32 reimplementado ([métodos](../../metodos/fatorial-dois-niveis.md#10-validação)); paridade `design.parity.test.ts`.
 2. [x] Fluxo PB funciona sem apresentar testes não estimáveis como válidos. *Evidência:* caso de validação 004 (saturado: EP, t e p indefinidos; Lenth rotulado como indicativo), caso 003 (PB 12), `design-flow.spec.ts` (inclui exemplo 02), fatos `design.saturated`/`design.lenth_only`.
 3. [x] Mesma semente produz a mesma ordem no Windows e no navegador. *Evidência:* navegador (WebAssembly) = Linux nativo = **Windows nativo** = referência Python: o job `desktop-windows` da [execução 41334658975](https://github.com/VitorMazziero/enzitag-optima/actions/runs/41334658975) (`windows-latest`, Windows Server 2025, build 26100) confirmou, via `native-checks.mjs`, a ordem aleatória de 19 ensaios (semente 20261101) idêntica à referência independente e os efeitos e valores-p do caso 001. **Ressalva:** a imagem da CI não é um Windows 11 de usuário.
-4. [x] Inventário Protimiza e decisão sobre o rótulo CCD registrados antes da ET07. *Evidência:* [catálogo funcional](../../produto/catalogo-funcional.md#inventário-protimiza-et06), [DT-0011, item 9](../../decisoes-tecnicas/dt-0011-planejamentos-dois-niveis.md). **Limite:** sem acesso ao serviço; itens incertos e pergunta não bloqueante ao usuário permanecem.
+4. [x] Inventário funcional e decisão sobre o rótulo CCD registrados antes da ET07. *Evidência:* [catálogo funcional](../../produto/catalogo-funcional.md#inventário-funcional-et06), [DT-0011, item 9](../../decisoes-tecnicas/dt-0011-planejamentos-dois-niveis.md). **Limite:** sem acesso ao serviço; itens incertos e pergunta não bloqueante ao usuário permanecem.
 
 ## 8. Verificação
 
@@ -83,14 +83,14 @@ Testes de propriedades das matrizes; casos de validação de análise; paridade 
 
 ## 9. Documentação a criar ou atualizar
 
-Especificações, fichas, DTs, [catálogo funcional](../../produto/catalogo-funcional.md) (inventário Protimiza), [matriz de cobertura](../../produto/matriz-cobertura.md) e exemplo.
+Especificações, fichas, DTs, [catálogo funcional](../../produto/catalogo-funcional.md) (inventário funcional), [matriz de cobertura](../../produto/matriz-cobertura.md) e exemplo.
 
 ## 10. Riscos
 
 | Risco | Mitigação |
 |---|---|
 | Usuário iniciante interpretar desenho saturado como conclusivo | C18 explica a limitação; testes indisponíveis aparecem como tal |
-| Inventário Protimiza incompleto sem acesso autenticado | Registrar o que foi conferido e o que permanece incerto |
+| Inventário funcional incompleto sem acesso autenticado | Registrar o que foi conferido e o que permanece incerto |
 
 ## 11. Registro de progresso
 
@@ -104,15 +104,15 @@ Especificações, fichas, DTs, [catálogo funcional](../../produto/catalogo-func
 | 2026-11-01 | **Exemplo 02** (PB 12 + 4 centrais, seis componentes de meio de cultivo): efeitos recalculados com NumPy fora do código e conferidos no E2E. A recomendação passou a oferecer **dois** tamanhos de PB. |
 | 2026-11-01 | **Nativo:** `native-checks.mjs` ampliado (planejamento aleatorizado e análise 2³) e executado sob Xvfb no Linux: aprovado. |
 | 2026-11-01 | **Windows (CI):** a execução 41334658975 passou em `windows-latest` (Windows Server 2025, build 26100) com a geração aleatorizada e a análise de planejamento no `native-checks.mjs`: critério 3 atendido. |
-| 2026-11-01 | **Documentação:** especificações de quatro métodos, DT-0011, fichas C11 e U06, catálogo (inventário Protimiza), matriz, mapa de módulos, formato `.enzitag`, validação e exemplos. |
+| 2026-11-01 | **Documentação:** especificações de quatro métodos, DT-0011, fichas C11 e U06, catálogo (inventário funcional), matriz, mapa de módulos, formato `.enzitag`, validação e exemplos. |
 
-**Retomada.** Ramo `claude/epic-keller-3ad7jc`; T01–T12 concluídas; T01–T12 concluídas e critérios 1–4 com evidência; plano movido para `concluidos/`. Ressalvas: inventário Protimiza parcial (sem acesso ao serviço) e Windows 11 literal não verificado. Próxima etapa em código: ET07.
+**Retomada.** Ramo `claude/epic-keller-3ad7jc`; T01–T12 concluídas; T01–T12 concluídas e critérios 1–4 com evidência; plano movido para `concluidos/`. Ressalvas: inventário funcional parcial (sem acesso ao serviço) e Windows 11 literal não verificado. Próxima etapa em código: ET07.
 
 ## 12. Desvios e descobertas
 
 - **Defeitos encontrados na interface pelo E2E:** `applyDesign` não era encaminhada pelo reducer do espaço de trabalho, e contadores de revisão eram sobrescritos, gerando identificadores duplicados; corrigido, com teste de unidade.
 - **Recomendação de PB:** a primeira versão oferecia um só tamanho; passou a oferecer os dois menores.
 - **Arquivos não criados:** `replication.rs` (cabe em `generate.rs`), `interactions.rs`, `pareto.rs` e `observed_predicted.rs` (cabem em `visualization/effects.rs` e `designs/analysis.rs`), `DesignSelector.tsx` e `DesignOptions.tsx` (cabem em `DesignPanel.tsx`). Mapa de módulos atualizado.
-- **Inventário Protimiza parcial:** sem acesso ao serviço, às capturas originais e a `referencias/` neste ambiente; a decisão sobre o rótulo CCD não depende dele (composto central com `α` informado).
+- **Inventário funcional parcial:** sem acesso ao serviço, às capturas originais e a `referencias/` neste ambiente; a decisão sobre o rótulo CCD não depende dele (composto central com `α` informado).
 - **DIC com fator categórico:** a geração aleatorizada de um DIC não estava no escopo da ET06 (apenas dois níveis); a análise do DIC já existe (ET05). Pendente para decisão de etapa (registrado na matriz).
 - **Teste de curvatura:** implementado por coluna indicadora em vez de um teste separado; equivale ao clássico em modelos saturados (verificado).

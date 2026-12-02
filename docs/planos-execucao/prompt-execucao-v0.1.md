@@ -83,7 +83,7 @@ Os resumos abaixo orientam a execução; **todas as tarefas e critérios dos arq
 | 3 — ET03 | `et03-projeto-local-importacao.md` | `.enzitag`, vários experimentos, revisões, análises vinculadas, colagem/CSV/XLSX/matrizes, recuperação após dois segundos, reabertura cruzada e falhas de armazenamento sem perda de dados |
 | 4 — ET04 | `et04-fundamentos-numericos-modelos.md` | Álgebra e QR com rank, funções especiais, Normal/t/F/qui-quadrado, regressão, covariância, predições, ANOVA da regressão e diagnósticos; casos NIST e caudas/quantis |
 | 5 — ET05 | `et05-anova-tukey-letras.md` | Amplitude studentizada, ANOVA de um fator, Tukey/Tukey–Kramer, comparações e letras, boxplot e médias com incerteza nomeada; primeiro percurso completo com exportação inicial |
-| 6 — ET06 | `et06-fatoriais-plackett-burman.md` | Fatorial completo/fracionário, geradores, resolução, confundimento, PB, codificação e aleatorização reprodutível; efeitos, Pareto e predição; inventário Protimiza e esclarecimento do rótulo CCD |
+| 6 — ET06 | `et06-fatoriais-plackett-burman.md` | Fatorial completo/fracionário, geradores, resolução, confundimento, PB, codificação e aleatorização reprodutível; efeitos, Pareto e predição; inventário funcional e esclarecimento do rótulo CCD |
 | 7 — ET07 | `et07-superficies-resposta.md` | DCCR/CCRD, face centrada, opção CCD após conferência, Box–Behnken e personalizado; termos quadráticos, erro puro/falta de ajuste, equações, malhas 3D e contornos |
 | 8 — ET08 | `et08-otimizacao.md` | Objetivos, faixas, restrições, desejabilidade, pesos, múltiplos candidatos, convergência, cancelamento e ensaios de confirmação; segundo percurso completo |
 | 9 — ET09 | `et09-graficos-exportacao.md` | Estilo e idioma independentes, personalização essencial, SVG/PNG, CSV/XLSX e HTML, proveniência; inspeção dos arquivos reais exportados |
@@ -99,7 +99,7 @@ Antes de iniciar ET01, execute seu inventário de ferramentas e confira que a br
 - Valide contra referências independentes com versões/configurações equivalentes e tolerâncias justificadas por grandeza. Paridade nativo/WASM é necessária, mas não substitui a referência independente.
 - Preserve domínio validado e limitações de precisão; não declarar suporte irrestrito a dados mal condicionados ou desenhos saturados. Não declarar ótimo global sem demonstração apropriada.
 - Letras devem representar as comparações calculadas da mesma família. Pares não testados não são pares não significativos; compartilhar letra não prova equivalência. Testar relações entre grupos, não apenas caracteres iguais aos de outro programa.
-- Não copiar a nomenclatura CCD das capturas como se fosse especificação matemática. Documente a investigação e as incertezas; não invente recursos da área autenticada do Protimiza.
+- Não copiar a nomenclatura CCD das capturas como se fosse especificação matemática. Documente a investigação e as incertezas; não invente recursos da área autenticada da referência funcional.
 - Projetos guardam resultados ligados à revisão de origem; reabrir não recalcula silenciosamente. Alteração dos dados não permite apresentar resultado antigo como atualizado.
 - Migrações e salvamento devem preservar originais e recuperação. Exportações refletem a mesma análise e identificam incerteza, método, configuração e versão.
 

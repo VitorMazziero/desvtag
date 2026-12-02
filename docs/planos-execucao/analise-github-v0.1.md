@@ -29,7 +29,7 @@ Principais entregas recebidas:
 1. A base de implementação precisa conter `eff1654` ou a integração equivalente. Partir da `main` antiga perderia o planejamento atualizado.
 2. A v0.1 inclui comparação ANOVA/Tukey/letras e PB → superfície → otimização/confirmação, com Windows e navegador. Não se resume à fundação técnica.
 3. Exportação inicial: SVG/PNG, CSV/XLSX e HTML. PDF, Drive e análises avançadas ficam para versões posteriores, permanecendo no catálogo do produto.
-4. O inventário Protimiza e o rótulo CCD continuam dependendo de conferência; o texto do plano não é evidência de cobertura científica já alcançada.
+4. O inventário funcional e o rótulo CCD continuam dependendo de conferência; o texto do plano não é evidência de cobertura científica já alcançada.
 5. Publicação permanece condicionada à PD-15 e à decisão do usuário, pois o repositório deve continuar privado por enquanto.
 6. Ao mover etapas entre planejados, ativos e concluídos, atualizar também os links de todos os índices/planos afetados.
 

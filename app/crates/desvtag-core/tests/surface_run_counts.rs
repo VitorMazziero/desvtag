@@ -1,11 +1,8 @@
-//! Contagem de ensaios das telas «Methodology» do Protimiza (ET14-T02, PD-05).
+//! Contagem de ensaios dos planejamentos fatoriais e de superfície de resposta (ET14-T02, PD-05).
 //!
-//! As fórmulas vêm das capturas `03`, `04` e `05` fornecidas pelo usuário (quatro fatores, uma
-//! repetição genuína, três pontos centrais): CCRD `r·(2^k + 2·k) + cp = 27`, FCD o mesmo, e a opção
-//! rotulada «CCD» `r·2^k + cp = 19`, ou seja, **fatorial completo de dois níveis com pontos
-//! centrais**: apesar do rótulo, não há pontos axiais. O aplicativo reproduz as três contagens
-//! com os planejamentos que já tem (composto central rotacional, face centrada e fatorial com
-//! centros).
+//! Confere as fórmulas padrão para CCRD `r·(2^k + 2·k) + cp`, FCD (mesma contagem) e fatorial
+//! completo de dois níveis com pontos centrais `r·2^k + cp` (sem pontos axiais), verificando as
+//! contagens e a matriz codificada padrão geradas pelo motor.
 #![allow(clippy::expect_used)]
 
 use desvtag_core::designs::count_runs;

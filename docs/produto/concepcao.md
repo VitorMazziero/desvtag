@@ -8,16 +8,16 @@ Registro dos requisitos e da fundamentação do produto. As decisões de produto
 
 - **Nome:** DesvTAG a partir da v0.4. As primeiras versões saíram como EnziTAG Optima. O [plano de migração](../planos-execucao/plano-v0.4.md#10-mudança-de-identidade-para-desvtag--implementação-final-da-v04) registra a identidade e a compatibilidade.
 - **Público inicial:** colegas e alunos do laboratório, incluindo pessoas sem experiência em estatística.
-- **Experiência desejada:** intuitiva e guiada, mais próxima do Protimiza do que de uma ferramenta generalista como o Minitab.
+- **Experiência desejada:** intuitiva e guiada, mais próxima da referência funcional do que de uma ferramenta generalista como o Minitab.
 - **Casos típicos:** planejamento Plackett–Burman (PB) e otimização de parâmetros de cultivos ou reações enzimáticas.
 - **Plataformas:** aplicativo desktop e versão no navegador desde o início.
 - **Idiomas:** português e inglês desde o início, nas versões Windows e navegador.
 - **Temas iniciais:** Modern Dark, Professional e Soft Light, nas versões Windows e navegador. O usuário confirmou que o prompt Software será a base do Soft Light, com substituição do azul elétrico pela paleta do logo EnziTAG. Soft Light é o padrão e a preferência será salva por dispositivo. As referências estão em [docs/temas](../temas/README.md).
-- **Catálogo aprovado:** todos os métodos existentes no Protimiza e as famílias de planejamentos, análises, comparações, modelos, gráficos e otimização discutidas no projeto. O inventário consolidado está no [catálogo funcional](catalogo-funcional.md); o detalhamento e a implementação serão progressivos.
-- **Referência de fluxo:** preservar o pipeline do Protimiza, acrescentando interpretação dos resultados e mais recursos gráficos.
+- **Catálogo aprovado:** todos os métodos existentes na referência funcional e as famílias de planejamentos, análises, comparações, modelos, gráficos e otimização discutidas no projeto. O inventário consolidado está no [catálogo funcional](catalogo-funcional.md); o detalhamento e a implementação serão progressivos.
+- **Referência de fluxo:** preservar o pipeline da referência funcional, acrescentando interpretação dos resultados e mais recursos gráficos.
 - **Além de DoE:** incluir Tukey e outros testes de comparação utilizados fora de um planejamento experimental.
 - **Abrangência desejada:** aplicativo completo e extensível, sem restringir a concepção a um único experimento ou conjunto fixo de fatores.
-- **Definição dos fatores:** permitir que o usuário cadastre fatores e respostas, como no Protimiza. As condições de validade de cada planejamento precisam ser respeitadas.
+- **Definição dos fatores:** permitir que o usuário cadastre fatores e respostas, como na referência funcional. As condições de validade de cada planejamento precisam ser respeitadas.
 - **Situações iniciais de comparação:** grupos independentes, comparações contra controle, combinações de fatores, dados pareados e acompanhamento das mesmas unidades ao longo do tempo podem servir como base inicial. Os procedimentos específicos ainda precisam ser definidos.
 - **Gráficos desejados:** superfícies 3D, contornos, efeitos e interações, diagnóstico de resíduos, comparação de médias com letras e otimização simultânea de respostas.
 - **Tukey:** gerar as letras de comparação e incorporá-las ao gráfico.
@@ -35,7 +35,7 @@ O registro histórico local `plans/conversa_rust_doe_estatistica.md` (mantido fo
 
 ## Referências visuais preservadas
 
-As 13 capturas fornecidas pelo usuário estão no diretório local `referencias/protimiza/`, sem edição e com verificação de integridade. Há 12 imagens distintas. Esse acervo de consulta permanece fora do repositório público, junto à literatura local.
+As 13 capturas fornecidas pelo usuário estão no diretório local `referencias/`, sem edição e com verificação de integridade. Há 12 imagens distintas. Esse acervo de consulta permanece fora do repositório público, junto à literatura local.
 
 O fluxo visível nessas capturas é:
 

@@ -20,7 +20,7 @@ Pages e Releases disponibilizam a v0.3.0. A v0.4 está em `feat/v0.4` local, com
 
 O `.gitignore` mantém fora do repositório:
 
-- `referencias/`: capturas do Protimiza e literatura de consulta.
+- `referencias/`: capturas da referência funcional e literatura de consulta.
 - `plans/conversa_rust_doe_estatistica.md`: registro histórico da conversa anterior. A pasta `plans/` não existe mais no repositório; a regra do `.gitignore` foi mantida para este arquivo local.
 - Credenciais locais, variáveis de ambiente, dependências instaladas e arquivos gerados.
 

@@ -132,6 +132,6 @@ docs/
 
 ## Materiais locais fora do Git
 
-- `referencias/`: capturas do Protimiza e literatura de consulta.
+- `referencias/`: capturas da referência funcional e literatura de consulta.
 - `plans/conversa_rust_doe_estatistica.md`: registro histórico da conversa anterior, no computador do usuário. A pasta `plans/` deixou de existir no repositório; a regra do `.gitignore` foi mantida para que esse arquivo local continue fora do Git. Ele pode ser movido para `referencias/`.
 - `.local/`, credenciais, variáveis de ambiente, dependências instaladas e arquivos gerados.

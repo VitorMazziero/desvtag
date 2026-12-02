@@ -22,7 +22,7 @@ Os dois percursos que a v0.1 precisa entregar completos, nas duas plataformas:
 1. **Comparar tratamentos:** quatro condições de reação enzimática com réplicas experimentais independentes → ANOVA de um fator → Tukey–Kramer → letras no gráfico → exportação → salvar e reabrir.
 2. **Planejar e otimizar:** triagem Plackett–Burman → superfície de resposta (DCCR/CCRD) → otimização de uma ou várias respostas → proposta de ensaios de confirmação.
 
-Esses percursos correspondem ao primeiro exemplo integrado aprovado (§13 das decisões) e aos casos típicos da concepção (PB e otimização de cultivos ou reações enzimáticas). Também cobrem a lista de planejamentos do Protimiza visível nas capturas (CCRD, FCD, CCD, FFD, PB e Custom Design).
+Esses percursos correspondem ao primeiro exemplo integrado aprovado (§13 das decisões) e aos casos típicos da concepção (PB e otimização de cultivos ou reações enzimáticas). Também cobrem a lista de planejamentos da referência funcional visível nas capturas (CCRD, FCD, CCD, FFD, PB e Custom Design).
 
 ## 2. Escopo incluído
 
@@ -120,7 +120,7 @@ As pendências estão no [registro de decisões pendentes](../produto/decisoes-p
 | PD-02 Contêiner `.enzitag`, esquema e migrações | ET03 |
 | PD-03 Retenção do histórico e limites de recuperação | ET03 |
 | PD-04 Variantes, estimadores, algoritmos e tolerâncias | ET04–ET08 |
-| PD-05 Inventário Protimiza e rótulo CCD | ET06–ET07 |
+| PD-05 Inventário funcional e rótulo CCD | ET06–ET07 |
 | PD-06 Grade de dados, gráficos e renderização 3D | ET02, ET05, ET07, ET09 |
 | PD-07 Estratégia de busca da otimização | ET08 |
 | PD-08 Dados reais autorizados | Todas |
@@ -147,7 +147,7 @@ As pendências estão no [registro de decisões pendentes](../produto/decisoes-p
 | Licenças e peso de bibliotecas JS (grade, planilha, 3D) | Incompatibilidade com MIT ou pacote web grande | Critérios de licença e tamanho nas DTs (ET02, ET03, ET05, ET07) |
 | Ferramentas WASM em transição de manutenção | Build web quebrado | Verificar situação das ferramentas em ET01 e fixar versões |
 | Instalador sem assinatura de código | Alertas do Windows ao instalar | PD-11; documentar instalação nas notas da versão |
-| Inventário Protimiza incompleto | Cobertura declarada incorreta | ET06 conclui inventário; notas de versão dizem o que foi conferido |
+| Inventário funcional incompleto | Cobertura declarada incorreta | ET06 conclui inventário; notas de versão dizem o que foi conferido |
 
 ## 10. Registro de alterações deste plano
 

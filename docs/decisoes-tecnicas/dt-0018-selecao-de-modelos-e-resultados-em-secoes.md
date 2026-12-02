@@ -4,7 +4,7 @@
 |---|---|
 | Estado | Aceita |
 | Data | 2026-11-01 |
-| Origem | Pedido do usuário em 2026-11-01 (organização e seleção de termos como no Protimiza; página de resultados dividida em seções, com a exportação por último); plano da [ET11](../planos-execucao/concluidos/et11-selecao-de-modelos-e-navegacao.md) |
+| Origem | Pedido do usuário em 2026-11-01 (organização e seleção de termos como na referência funcional; página de resultados dividida em seções, com a exportação por último); plano da [ET11](../planos-execucao/concluidos/et11-selecao-de-modelos-e-navegacao.md) |
 | Pendências relacionadas | — |
 | Substitui / substituída por | Complementa a [DT-0012](dt-0012-superficie-de-resposta.md) (superfície de resposta) e a [DT-0014](dt-0014-exportacao-e-relatorio.md) (exportação) |
 

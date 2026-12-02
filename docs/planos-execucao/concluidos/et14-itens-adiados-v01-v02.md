@@ -20,7 +20,7 @@ Fechar o que ficou pendente nas versões anteriores, mais o defeito encontrado a
 **Inclui**
 
 - Verificação da atualização v0.1.0 → v0.2.0 (e v0.2.0 → candidata da v0.3) com projetos abertos e preservados.
-- Conferência da opção CCD no Protimiza, se o usuário enviar as capturas (PD-05).
+- Conferência da opção CCD na referência funcional, se o usuário enviar as capturas (PD-05).
 - Seleção e comparação de modelos para efeitos de dois níveis.
 - Sementes como texto nos contratos (ou outra solução da DT), para que qualquer semente `u64` funcione no navegador.
 - PDF: família de fonte da figura (serifa e monoespaçada embutidas) e hachura real na região de extrapolação, se a DT mostrar que é viável sem dependência pesada.
@@ -37,7 +37,7 @@ Fechar o que ficou pendente nas versões anteriores, mais o defeito encontrado a
 - [ET10](../concluidos/et10-integracao-publicacao.md) (T08, T09, critérios 2 e 3); [registro de publicação](../../distribuicao/publicacao.md); [DT-0017](../../decisoes-tecnicas/dt-0017-atualizador-assinado-e-publicacao.md).
 - [ET11](../concluidos/et11-selecao-de-modelos-e-navegacao.md) (T09; descoberta 9); [DT-0018](../../decisoes-tecnicas/dt-0018-selecao-de-modelos-e-resultados-em-secoes.md); [seleção de modelos](../../metodos/selecao-de-modelos.md).
 - [ET12](../concluidos/et12-temas-adicionais-e-identidade-do-grupo.md) (T10); [DT-0020](../../decisoes-tecnicas/dt-0020-figuras-completas-e-exportacao-em-pdf.md) (limitações do PDF).
-- Pendências: PD-05 (CCD no Protimiza), PD-12 (matriz de navegadores).
+- Pendências: PD-05 (CCD na referência funcional), PD-12 (matriz de navegadores).
 
 ## 4. Decisões técnicas a registrar
 
@@ -51,7 +51,7 @@ Fechar o que ficou pendente nas versões anteriores, mais o defeito encontrado a
 ## 5. Tarefas
 
 - [x] **T01** — Atualização v0.1.0 → v0.2.0 verificada **pelo usuário** em 2026-11-02 (releases publicados; «Deu certo»); URL publicada verificada por mim em quatro navegadores (`tests/public`). Registrado em `docs/distribuicao/publicacao.md`; ET10 concluída.
-- [x] **T02** — PD-05 conferida com as capturas do Protimiza (`referencias/protimiza/03`, `04`, `05` e `10`, já fornecidas pelo usuário): a opção «CCD» do serviço tem `r·2^k + cp` ensaios (19 para k = 4, r = 1, cp = 3) e a matriz mostrada é um **fatorial 2⁴ em ordem padrão com 3 centrais, sem pontos axiais**; CCRD e FCD têm `r·(2^k + 2k) + cp` (27). O aplicativo reproduz as três contagens e a matriz (`protimiza_counts.rs`); a opção «CCD» corresponde ao **fatorial completo de dois níveis com pontos centrais**.
+- [x] **T02** — PD-05 conferida com as capturas da referência funcional (`referencias/03`, `04`, `05` e `10`, já fornecidas pelo usuário): a opção «CCD» do serviço tem `r·2^k + cp` ensaios (19 para k = 4, r = 1, cp = 3) e a matriz mostrada é um **fatorial 2⁴ em ordem padrão com 3 centrais, sem pontos axiais**; CCRD e FCD têm `r·(2^k + 2k) + cp` (27). O aplicativo reproduz as três contagens e a matriz (`surface_run_counts.rs`); a opção «CCD» corresponde ao **fatorial completo de dois níveis com pontos centrais**.
 - [x] **T03** — Seleção de modelos para efeitos de dois níveis: núcleo (`designs::selection`), operação `design.selectModel`, painel na seção «Modelo» da análise do planejamento, 4 casos independentes (statsmodels), paridade no WebAssembly e E2E. Método em [selecao-de-modelos §10.1](../../metodos/selecao-de-modelos.md). Sem caso para fracionários.
 - [x] **T04** — Sementes: a interface produz e aceita só 0 a 2⁵³ − 1 (`lib/seed.ts`, `max` nos três painéis); o motor segue aceitando `u64` ([DT-0024](../../decisoes-tecnicas/dt-0024-sementes-no-navegador-e-pdf-sem-novas-fontes.md)). A semente 9223372036854775813 continua verificada no Rust; o contrato com texto foi descartado (explicado na DT).
 - [x] **T05** — Decisão registrada na DT-0024: **manter** as duas limitações do PDF (fonte e hachura), por custo e benefício; reavaliar só a pedido.
@@ -108,4 +108,4 @@ O usuário fechou a v0.3 e levou as demais pendências para a [v0.4](../plano-v0
 
 - Capturas em inglês e inspeção dos temas no WebView2 (ET12-T10) e família de fonte e hachura no PDF → [ET27](../plano-v0.4.md#et27--acabamento-da-interface-e-da-exportação).
 - Seleção de modelos de dois níveis: casos independentes para fracionários e Plackett–Burman → [ET28](../plano-v0.4.md#et28--verificações-adicionais-e-itens-que-dependem-do-usuário).
-- Inventário das demais funções do Protimiza (PD-05, além do rótulo CCD, já conferido) → ET28.
+- Inventário das demais funções da referência funcional (PD-05, além do rótulo CCD, já conferido) → ET28.

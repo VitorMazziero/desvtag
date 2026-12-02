@@ -4,7 +4,7 @@ Formato inspirado em [Keep a Changelog](https://keepachangelog.com/pt-BR/1.1.0/)
 
 ## Pendências e escopo da verificação
 
-- Aceite do Google Drive com contas reais em web e Windows, publicação da nova URL e verificação dos canais de atualização. As decisões sobre edição simultânea e cobertura do Protimiza seguem no [plano da v0.4](docs/planos-execucao/plano-v0.4.md).
+- Publicação da versão web (GitHub Pages) e verificação final do canal experimental de atualizações.
 - Windows 11: a validação não será realizada (decisão do usuário, 2026-11-02).
 
 ## [0.5.0] — 2026-12-02

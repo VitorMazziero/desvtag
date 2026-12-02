@@ -5,7 +5,7 @@
 | Estado | Aceita |
 | Data | 2026-11-01 |
 | Origem | ET06-T01 |
-| Pendências relacionadas | PD-04 (variantes e algoritmos), PD-05 (rótulo CCD; ver [catálogo funcional](../produto/catalogo-funcional.md#inventário-protimiza-et06)) |
+| Pendências relacionadas | PD-04 (variantes e algoritmos), PD-05 (rótulo CCD; ver [catálogo funcional](../produto/catalogo-funcional.md#inventário-funcional-et06)) |
 | Substitui / substituída por | — |
 
 ## Contexto
@@ -46,9 +46,9 @@ Operações `designCount`, `designGenerate`, `designAnalyze` e `designRecommend`
 
 Fatorial completo até 12 fatores; 5000 ensaios no total; contagem calculada antes de gerar e exibida; recusa explícita acima disso.
 
-### 9. Rótulo CCD e inventário Protimiza (PD-05)
+### 9. Rótulo CCD e inventário funcional (PD-05)
 
-Sem acesso ao serviço ou às capturas, a nomenclatura da referência não é copiada. Os planejamentos de superfície (ET07) são nomeados pela geometria e pela fórmula, com `α` e contagens de pontos sempre exibidos; a opção rotulada CCD é coberta pelo composto central com `α` informado. O inventário, o que foi conferido e o que permanece incerto estão no [catálogo funcional](../produto/catalogo-funcional.md#inventário-protimiza-et06); a pergunta ao usuário não bloqueia a ET07.
+Sem acesso ao serviço ou às capturas, a nomenclatura da referência não é copiada. Os planejamentos de superfície (ET07) são nomeados pela geometria e pela fórmula, com `α` e contagens de pontos sempre exibidos; a opção rotulada CCD é coberta pelo composto central com `α` informado. O inventário, o que foi conferido e o que permanece incerto estão no [catálogo funcional](../produto/catalogo-funcional.md#inventário-funcional-et06); a pergunta ao usuário não bloqueia a ET07.
 
 ## Alternativas consideradas
 

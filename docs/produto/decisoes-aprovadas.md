@@ -21,7 +21,7 @@ Português e inglês desde o início, no Windows e navegador. Detectar o idioma 
 
 ## 3. Catálogo e desenvolvimento
 
-Manter o [catálogo completo aprovado](catalogo-funcional.md), incluindo a cobertura do Protimiza e os métodos discutidos. O usuário define os fatores e respostas; condições matemáticas e limites de recursos são explicitados, sem restringir o produto aos exemplos.
+Manter o [catálogo completo aprovado](catalogo-funcional.md), incluindo a cobertura da referência funcional e os métodos discutidos. O usuário define os fatores e respostas; condições matemáticas e limites de recursos são explicitados, sem restringir o produto aos exemplos.
 
 A tabela da resposta anterior não veio reproduzida no anexo; a ordem de referência daquela resposta é preservada aqui: fundamentos → comparação de tratamentos → triagem → superfícies e otimização → ampliação das análises → estruturas avançadas. O [roteiro do produto](../planos-execucao/roteiro-produto.md) detalha essa sequência e suas dependências; o [plano da primeira versão](../planos-execucao/plano-v0.1.md) define o recorte da v0.1. A ordem não reduz o escopo final.
 
@@ -92,7 +92,7 @@ Decisões do usuário ao finalizar a v0.1.0 (canal experimental):
 2. **Escopo da v0.1.0 ampliado:** implementar a geração aleatorizada de DIC com fator categórico e a personalização gráfica por figura salva no projeto ([DT-0016](../decisoes-tecnicas/dt-0016-dic-aleatorizado-e-estilo-por-figura.md)). O que continua fora: letras manuais e anotações livres, símbolos e posição das letras.
 3. **PD-11 — instalador sem assinatura de código** nesta versão; o **atualizador** usa chave própria de assinatura, **cuja geração o usuário autorizou** (chave privada em segredo do GitHub, fora do repositório; [DT-0017](../decisoes-tecnicas/dt-0017-atualizador-assinado-e-publicacao.md)).
 4. **Ambiente de verificação do Windows:** não haverá teste em Windows 11 limpo para a v0.1.0; a verificação do aplicativo Windows é feita no **Windows 10 Pro (build 19045)** da máquina de desenvolvimento do usuário, além de `windows-latest` na CI. Windows 11 fica registrado como **não verificado** nas notas de versão.
-5. Pendências que continuam do usuário: conferência da opção CCD e do rótulo no Protimiza; publicação efetiva (etiqueta, release e Pages).
+5. Pendências que continuam do usuário: conferência da opção CCD e do rótulo na referência funcional; publicação efetiva (etiqueta, release e Pages).
 
 ## 16. Escopo e plataforma da v0.2 (2026-11-01)
 
@@ -118,7 +118,7 @@ Decisões do usuário em 2026-11-02:
 Decisão do usuário em 2026-11-02, ao pedir «finalize essa etapa e partimos para publicação de v0.3, todas as outras pendências ficam para v0.4»:
 
 1. **A v0.3 é fechada com o que está entregue** (ET13 a ET21, com os itens não entregues listados em cada plano e no [relatório de validação da v0.3.0](../../validation/reports/v0.3.0/README.md)). Esta decisão é a aprovação, exigida pelo critério 1 de lançamento do [plano da v0.3](../planos-execucao/plano-v0.3.md#6-critérios-de-lançamento-da-v030), para os itens não entregues terem destino.
-2. **Todas as outras pendências vão para a v0.4**, no [plano da v0.4](../planos-execucao/plano-v0.4.md) (etapas ET22 a ET28): resultados das famílias novas guardados no projeto; modelos mistos, não linear, potência, misturas e ótimos avançados; Google Drive no Windows e verificação com contas reais; acabamento da interface; verificações externas (Safari real, canal de atualização ponta a ponta, domínio próprio, edição simultânea, Protimiza).
+2. **Todas as outras pendências vão para a v0.4**, no [plano da v0.4](../planos-execucao/plano-v0.4.md) (etapas ET22 a ET28): resultados das famílias novas guardados no projeto; modelos mistos, não linear, potência, misturas e ótimos avançados; Google Drive no Windows e verificação com contas reais; acabamento da interface; verificações externas (Safari real, canal de atualização ponta a ponta, domínio próprio, edição simultânea, ferramenta de referência).
 3. **Limitação conhecida da v0.3:** os resultados de misturas, modelos mistos, curvas de saturação e potência são **calculados ao pedir e não são guardados no projeto** nem entram nos relatórios; o critério «reabrir não recalcula» vale para as análises anteriores. Isto é registrado nas notas da versão.
 4. **Publicação da v0.3.0:** o usuário pediu que se parta para a publicação. Mesclagem do PR 6, etiqueta, release e Pages continuam dependendo de confirmação expressa depois de a candidata estar pronta e a CI verde.
 5. **Publicação feita** em 2026-11-02 com o «go» do usuário para mesclagem, etiqueta e Pages («you have go for merge/tag/Pages»); o release foi publicado pelo próprio usuário.

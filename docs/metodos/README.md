@@ -11,7 +11,7 @@ Para cada procedimento implementado, registrar em `<slug>.md` (por exemplo, `tuk
 - Exemplos e resultados intermediários.
 - Situação da validação e ligação com os respectivos casos de referência.
 
-O [catálogo funcional](../produto/catalogo-funcional.md) está aprovado como escopo e abrange o Protimiza e os métodos discutidos. A sequência está no [roteiro do produto](../planos-execucao/roteiro-produto.md) e no [plano da v0.1](../planos-execucao/plano-v0.1.md); a versão-alvo de cada método está na [matriz de cobertura](../produto/matriz-cobertura.md).
+O [catálogo funcional](../produto/catalogo-funcional.md) está aprovado como escopo e abrange a referência funcional e os métodos discutidos. A sequência está no [roteiro do produto](../planos-execucao/roteiro-produto.md) e no [plano da v0.1](../planos-execucao/plano-v0.1.md); a versão-alvo de cada método está na [matriz de cobertura](../produto/matriz-cobertura.md).
 
 ## Especificações
 

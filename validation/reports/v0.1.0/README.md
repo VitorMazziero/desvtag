@@ -86,7 +86,7 @@ Itens `v0.1` que **não** estão completos, com o registro exigido pelo critéri
 | Item | Situação | Decisão ou ação necessária |
 |---|---|---|
 | Letras manuais, anotações livres, símbolos e posição das letras nas figuras | Fora da v0.1 (a personalização cobre título, rótulos, exibição das letras e fonte) | v0.2 |
-| Conferência da opção CCD e do rótulo no serviço de referência (Protimiza) | Sem acesso ao serviço | Usuário: confirmar a matriz |
+| Conferência da opção CCD e do rótulo no serviço de referência (referência funcional) | Sem acesso ao serviço | Usuário: confirmar a matriz |
 | Windows 11 de 64 bits | **Não verificado** (decisão do usuário); verificado no Windows 10 e em `windows-latest` | Registrar nas notas de versão |
 | Publicação web (Pages), release do instalador e verificação da atualização | Fluxos prontos (`pages.yml`, `release.yml`); **nada publicado** | Mantenedor: etiqueta `v0.1.0`, rascunho de release, disparo do Pages |
 | Instalador sem assinatura de código (PD-11) | Decisão do usuário; o Windows pode mostrar aviso na primeira execução | Explicado nas notas do release |
