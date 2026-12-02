@@ -1,10 +1,10 @@
 name: Pages
 
-# Publica a versão web (build estática) no GitHub Pages em cada tag de versão ou por disparo manual.
+# Publica a versão web (build estática) no GitHub Pages a partir da branch main ou por disparo manual.
 on:
   workflow_dispatch:
   push:
-    tags: ["v*"]
+    branches: [main]
 
 permissions:
   contents: read
